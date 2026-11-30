@@ -1,0 +1,28 @@
+name: Publier l'application
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupérer les fichiers
+        uses: actions/checkout@v4
+
+      - name: Créer le fichier ZIP
+        run: zip -j mon-iptv-recorder.zip start.hta tv_recorder.htm channels.json
+
+      - name: Publier le ZIP
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: Dernière version
+          files: mon-iptv-recorder.zip
+          allow_updates: true
