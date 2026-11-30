@@ -5,7 +5,7 @@
 Ce script vous permet d'enregistrer vos émissions TV favorites en qualité d'image impeccable  avec un fichier de sortie MP4 relativement léger (optimisation parfaite, moins de 700Mo /H possible). Autre avantage très important: Lancez votre enregistrement et oubliez, pas besoin de surveiller vous êtes libre l'enregistrement s'arretera automartiquement.
 
 - fonctionne avec un pack TV de Cbilling (code à adapter pour une playlist IPTV différente) 
-- utilise VLC sur l'ordinateur.
+- nécessite VLC installé sur l'ordinateur.
 - fichier de sortie MP4, copier ensuite ce fichier sur une clef USB à destination du port USB de votre lecteur BlueRay de salon, ou de votre lecteur multimedia android (ex.: XiaomiTV).
 - arrêt de l'enregistrement automatique après une durée modifiable librement.
 - fonction de début d'entregistrement programmé, à désactiver ou réactiver à volonté selon vos besoins.
