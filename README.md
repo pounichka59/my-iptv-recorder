@@ -2,7 +2,7 @@
 
 ## interface simple et intuitive permettant d'enregistrer vos émissions TV (IPTV, diffusion en direct), avec arret d'enregistrement automarique et avec option de début d'enregistrement différé:
 
-Ce script vous permet d'enregistrer vos émissions TV favorites en qualité d'image impeccable  avec un fichier de sortie MP4 relativement léger (optimisation parfaite, moins de 700Mo /H possible). 
+Ce script vous permet d'enregistrer vos émissions TV favorites en qualité d'image impeccable  avec un fichier de sortie MP4 relativement léger (optimisation parfaite, moins de 700Mo /H possible). Autre avantage très important: Lancez votre enregistrement et oubliez, pas besoin de surveiller vous êtes libre l'enregistrement s'arretera automartiquement.
 
 - fonctionne avec un pack TV de Cbilling (code à adapter pour une playlist IPTV différente) 
 - utilise VLC sur l'ordinateur.
