@@ -35,6 +35,7 @@ projet d'évolution du script:
 - autres évolutions...
 
 Objectif technique / découverte au travers de cet exercice: 
+
 Cet exemple permet de créer du contenu html (fichier texte avec extension .hta) exploitable sans navigateur, ... double cliquer sur ce fichier ouvre une fenetre html (position, dimension au choix en parametre) sans navigateur (interface épurée), pas de barre d'adresse ni moindre menu, juste afficher ce qu'il faut, avec ou sans bordules autour, comportant des fonctions capables d'agir sur les applications installées sur l'ordinateur, comme pour cet exemple avec VLC. vous créez donc sans aucun outil votre propre appli avec interface totalement libre et fonctions variées très puissantes, .... possibilité d'écrire dans des fichiers, de les lire, d'interpretter tout contenu, de lister le contenus de répertoires etc ...
 
 Vous pouvez modifier ce script (dont je suis l'auteur et sans ia donc propre et accessible) pour l'adapter selon vos besoins, sa conception permet de traiter généralement n'importe quelle liste de lecture IPTV (pas uniquement Cbilling)
