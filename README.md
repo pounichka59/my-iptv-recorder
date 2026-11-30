@@ -32,6 +32,9 @@ projet d'évolution du script:
 - Gestion des abonnements IPTV et des chaines (autres que Cbilling)
 - autres évolutions...
 
+Objectif technique / découverte: 
+Cet exemple permet de créer du contenu html exploitable sans aucun navigateur (extension .hta), double cliquer sur ce fichier ouvre une fenetre html (position, dimension au choix en parametre) sans navigateur (interface épurée), pas de barre d'adresse ni moindre menu, juste afficher ce qu'il faut, avec ou sans bordules autour, et avec des fonctions permettant d'agir sur les applications installées, comme pour cet exemple avec VLC. vous créez donc votre ptopre outil avec interface totalement libre et fonctions variées et puissantes, possibilité d'écrire dans des fichiers, de les lire et d'interpretter le contenu, de lister des contenus de répertoires etc etc ...
+
 Vous pouvez modifier ce script dont je suis l'auteur pour l'adapter selon vos besoins, sa conception permet de traiter généralement n'immorte quelle liste de lecture IPTV (pas uniquement Cbilling)
 
   Sylvain DANGEL / [PrestAzur.fr](https://www.prestazur.fr/)
