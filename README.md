@@ -12,36 +12,37 @@ Ce script vous permet d'enregistrer vos émissions TV favorites en qualité d'im
 
   
 objectif d'utilisation et avantages: 
-- obtenir l'enregistrement d'une emission TV e  direct
+- obtenir l'enregistrement d'une emission TV
 - fin d'enregistrement automatique (rien à surveiller)
-- programmer un début d'enregistrement automatique
+- programmer un début d'enregistrement
 - interface simple et intuitive
 - Fichier de sortie optimisé avec une qualité d'image parfaite
 - aucun réglage technique, tout est automatique...  (codec, nombre d'images par secondes, définition d'image, etc...).
 
-Mise en place (avec un pack Cbilling): 
-- cliquez sur "Download" pour télécharger [ce fichier](https://github.com/pounichka59/iptv-live-auto-recording-hta/blob/main/iptv_recorder.hta) puis déposez-le dans un sous repertoire de votre choix, par exemple dans  C:\PRG\IPTV_RECORDER\
-- créer sur le bureau un raccourcis du fichier. méthode simple: copier le fichier puis clic droit sur le bureau et choisir "coller le raccourcis". Double cliquez sur le raccourcis pour afficher l'interface.
-- saisir une première fois l'identifiant de votre pack et cliquer sur le bouton "modifier" afin de le conserver en mémoire.
+Mise en place (pour cet exemple: avec un pack Cbilling): 
+- cliquer sur "Download" pour télécharger les trois fichiers complémentaires start.hta, tv_recorder.htm et channels.json, puis déposer les fichiers dans le repertoire de votre choix (exemple: dans  C:\PRG\IPTV_RECORDER\)
+- créer sur le bureau un raccourcis de start.hta.  Manipulation simple que je propose: CTRL+C pour copier le fichier puis clic droit sur le bureau et choisir "coller le raccourcis". Ensuite double cliquer sur le raccourcis pour lancer l'interface de cet outil.
+- nécessaire une premiere fois: saisir une première fois l'identifiant de votre pack et cliquer sur le bouton "modifier" afin de le conserver en mémoire.
 
 [![iptv-live-auto-recording-hta](README/watching_cbilling.png)](https://cbilling.eu/index.php)
 
 projet d'évolution du script: 
-- modifier le nom de fichier et son emplacement (par exemple pour générer le fichier de sortie directement sur clef USB)
-- ajouter / supprimer un programme
+- modifier la destination du fichier de sortie (par exemple pour que le fichuer d'enregistrement soit déposé directement sur clef USB)
+- ajouter / supprimer un programme d'enregistrement
 - pilotage à distance: pour ajouter un programme d'enregistrement et l'activer
 - Gestion des abonnements IPTV et des chaines (autres que Cbilling)
+- Gestion des catégories
 - autres évolutions...
 
-Objectif technique / découverte: 
-Cet exemple permet de créer du contenu html exploitable sans aucun navigateur (extension .hta), double cliquer sur ce fichier ouvre une fenetre html (position, dimension au choix en parametre) sans navigateur (interface épurée), pas de barre d'adresse ni moindre menu, juste afficher ce qu'il faut, avec ou sans bordules autour, et avec des fonctions permettant d'agir sur les applications installées, comme pour cet exemple avec VLC. vous créez donc votre ptopre outil avec interface totalement libre et fonctions variées et puissantes, possibilité d'écrire dans des fichiers, de les lire et d'interpretter le contenu, de lister des contenus de répertoires etc etc ...
+Objectif technique / découverte au travers de cet exercice: 
+Cet exemple permet de créer du contenu html (fichier texte avec extension .hta) exploitable sans navigateur, ... double cliquer sur ce fichier ouvre une fenetre html (position, dimension au choix en parametre) sans navigateur (interface épurée), pas de barre d'adresse ni moindre menu, juste afficher ce qu'il faut, avec ou sans bordules autour, comportant des fonctions capables d'agir sur les applications installées sur l'ordinateur, comme pour cet exemple avec VLC. vous créez donc sans aucun outil votre propre appli avec interface totalement libre et fonctions variées très puissantes, .... possibilité d'écrire dans des fichiers, de les lire, d'interpretter tout contenu, de lister le contenus de répertoires etc ...
 
-Vous pouvez modifier ce script dont je suis l'auteur pour l'adapter selon vos besoins, sa conception permet de traiter généralement n'immorte quelle liste de lecture IPTV (pas uniquement Cbilling)
+Vous pouvez modifier ce script (dont je suis l'auteur et sans ia donc propre et accessible) pour l'adapter selon vos besoins, sa conception permet de traiter généralement n'importe quelle liste de lecture IPTV (pas uniquement Cbilling)
 
   Sylvain DANGEL / [PrestAzur.fr](https://www.prestazur.fr/)
 ---
 
-Revendeur de pack TV Cbilling, vous pouvez me contacter pour tout abonnement. Je fournis également des terminaux à raccorder directement sur votre téléviseur, proposant un affichage direct en plein écran des chaines TV de votre abonnement (immédiatement au démarrage, sans passer par un menu comme celà se produit généralement sur tout lecteurs multimédia que vous trouverez dans le commerce), puis offrant la possibilité de zapper par telecommande munie de touches numerotées (utilisation simple et fonctionnelle comme avec un tunner TV classique). En résumé: branchez, allumez, utilisez. Fini les prises de tete.
+Revendeur de pack TV Cbilling, vous pouvez me contacter pour tout abonnement. Au besoin je livre également des terminaux pour votre téléviseur, offrant un affichage direct et en plein écran des chaines TV de votre abonnement (accès immédiatement au démarrage, sans passer par un menu, tel que celà se produit généralement sur tout lecteurs multimédia), accompagné d'une télécommande munie de touches numerotées (comme sur la télécommande d'une TV classique) permettant de zapper librement, offrant un confort d'utilisation, tout simplement, stable sans nécessité de mise à jour et autre désagrément. En résumé: branchez, allumez, visionnez.
 
-Pour vos besoins multimedia je propose également des routeurs pré-équipés VPN CyberGhost, permettant de protéger ensemble tout appareils connectés en Wi-Fi ou par cable ethernet sur ce routeur. 
-Ce routeur convient parfaitement pour le streamming ou le visionnage TV (mémoire interne, processeur performant...), il ne contient pas de systeme android embarqué donc son fonctionnement demeure stable et constant, oubliez toute notion de mise à jour perpétuelle, aucun changement n'est prévu dans la durée.
+Pour vos besoins multimedia je propose aussi des routeurs neufs pré-équipés VPN CyberGhost, vous permettant de protéger ensemble tout appareils connectés en Wi-Fi ou par cable ethernet sur ce routeur. 
+Ce modèle de routeur VPN Cyberghost convient parfaitement pour le streamming ou le visionnage TV (mémoire interne, processeur performant...), il ne contient pas de systeme android embarqué donc son fonctionnement est totalement stable et constant, l'esprit libre oubliez définitivement toute notion de mise à jour perpétuelle, aucun changement n'est nécessire dans la durée.
