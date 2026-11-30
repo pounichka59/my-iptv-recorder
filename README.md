@@ -20,11 +20,9 @@ Ce script vous permet d'enregistrer vos émissions TV favorites en qualité d'im
 - aucun réglage technique, tout est automatique...  (codec, nombre d'images par secondes, définition d'image, etc...).
 
 **Mise en place (pour cet exemple: avec un pack Cbilling):**
-- cliquer sur "Download" pour télécharger les trois fichiers complémentaires start.hta, tv_recorder.htm et channels.json, puis déposer les fichiers dans le repertoire de votre choix (exemple: dans  C:\PRG\IPTV_RECORDER\)
+- cliquer sur "Download" pour télécharger les trois fichiers complémentaires [start.hta](https://github.com/pounichka59/my-iptv-recorder/blob/main/start.hta), tv_recorder.htm et channels.json, puis déposer les fichiers dans le repertoire de votre choix (exemple: dans  C:\PRG\IPTV_RECORDER\)
 - créer sur le bureau un raccourcis de **start.hta**.  Manipulation simple que je propose: CTRL+C pour copier le fichier puis clic droit sur le bureau et choisir "coller le raccourcis". Ensuite double cliquer sur le raccourcis pour lancer l'interface de cet outil.
 - nécessaire une premiere fois: saisir une première fois l'identifiant de votre pack et cliquer sur le bouton "modifier" afin de le conserver en mémoire.
-
-- [![my-iptv-recorder](start.hta)](https://www.shelly.com/fr)
   
 
 [![iptv-live-auto-recording-hta](README/watching_cbilling.png)](https://cbilling.eu/index.php)
