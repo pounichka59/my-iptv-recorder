@@ -24,10 +24,6 @@ Ce script vous permet d'enregistrer vos émissions TV favorites en qualité d'im
 - créer sur le bureau un raccourcis de **start.hta**.  Manipulation simple que je propose: CTRL+C pour copier le fichier puis clic droit sur le bureau et choisir "coller le raccourcis". Ensuite double cliquer sur le raccourcis pour lancer l'interface de cet outil.
 - nécessaire une premiere fois: saisir une première fois l'identifiant de votre pack et cliquer sur le bouton "modifier" afin de le conserver en mémoire.
 
-[ce fichier](https://github.com/pounichka59/my-iptv-recorder/raw/refs/heads/main/start.hta?download=1)
-[ce fichier](https://github.com/pounichka59/my-iptv-recorder/raw/refs/heads/main/start.hta?download=1)
-[ ce fichier ](https://github.com/pounichka59/iptv-live-auto-recording-hta/raw/refs/heads/main/iptv_recorder.hta?download=1) 
-
   
 
 [![iptv-live-auto-recording-hta](README/watching_cbilling.png)](https://cbilling.eu/index.php)
