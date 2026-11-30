@@ -26,6 +26,11 @@ Ce script vous permet d'enregistrer vos émissions TV favorites en qualité d'im
 
 [![iptv-live-auto-recording-hta](README/watching_cbilling.png)](https://cbilling.eu/index.php)
 
+
+**Objectif technique / découverte au travers de cet exercice:**
+
+Cet exemple permet de créer du contenu html (fichier texte avec extension .hta) exploitable sans navigateur, ... double cliquer sur ce fichier ouvre une fenetre html (position, dimension au choix en parametre) sans navigateur (interface épurée), pas de barre d'adresse ni moindre menu, juste afficher ce qu'il faut, avec ou sans bordules autour, comportant des fonctions capables d'agir sur les applications installées sur l'ordinateur, comme pour cet exemple avec VLC. vous créez donc sans aucun outil votre propre appli avec interface totalement libre et fonctions variées très puissantes, .... possibilité d'écrire dans des fichiers, de les lire, d'interpretter tout contenu, de lister le contenus de répertoires etc ...
+
 **projet d'évolution du script:**
 - modifier la destination du fichier de sortie (par exemple pour que le fichuer d'enregistrement soit déposé directement sur clef USB)
 - ajouter / supprimer un programme d'enregistrement
@@ -34,13 +39,7 @@ Ce script vous permet d'enregistrer vos émissions TV favorites en qualité d'im
 - Gestion des catégories
 - autres évolutions...
 
-
-**Objectif technique / découverte au travers de cet exercice:**
-
-Cet exemple permet de créer du contenu html (fichier texte avec extension .hta) exploitable sans navigateur, ... double cliquer sur ce fichier ouvre une fenetre html (position, dimension au choix en parametre) sans navigateur (interface épurée), pas de barre d'adresse ni moindre menu, juste afficher ce qu'il faut, avec ou sans bordules autour, comportant des fonctions capables d'agir sur les applications installées sur l'ordinateur, comme pour cet exemple avec VLC. vous créez donc sans aucun outil votre propre appli avec interface totalement libre et fonctions variées très puissantes, .... possibilité d'écrire dans des fichiers, de les lire, d'interpretter tout contenu, de lister le contenus de répertoires etc ...
-
-
-Vous pouvez modifier ce script (dont je suis l'auteur et sans ia donc propre et accessible) pour l'adapter selon vos besoins, sa conception permet de traiter généralement n'importe quelle liste de lecture IPTV (pas uniquement Cbilling)
+Auteur de ce code (sans ia, donc parfaitement controlé, ordonné, propre) vous êtes libres de l'adapter selon vos besoins, sa conception permet de traiter généralement n'importe quelle liste de lecture IPTV (pas uniquement Cbilling), bonne utilisation !
 
   Sylvain DANGEL / [PrestAzur.fr](https://www.prestazur.fr/)
 ---
