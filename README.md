@@ -1,6 +1,6 @@
 [![iptv-live-auto-recording-hta](README/logo-f.png)](https://cbilling.eu/index.php)
 
-## interface simple et intuitive pour l'enregistrement d'une émission TV avec IPTV (diffusion en direct):
+## interface simple et intuitive permettant d'enregistrer vos émissions TV (IPTV, diffusion en direct), avec arret d'enregistrement automarique et avec option de début d'enregistrement différé:
 
 Ce script vous permet d'enregistrer vos émissions TV favorites en qualité d'image impeccable  avec un fichier de sortie MP4 relativement léger (optimisation parfaite, moins de 700Mo /H possible). 
 
