@@ -1,5 +1,28 @@
 name: Publier l'application
 
+# ============================================================
+# À PERSONNALISER : modifiez uniquement ces deux variables
+# ============================================================
+
+env:
+  # Nom du fichier ZIP qui sera téléchargeable.
+  # Il doit être identique à NOM_DU_ZIP.zip dans le lien du README.
+  ZIP_NAME: mon-iptv-recorder.zip
+
+  # Liste des fichiers à inclure dans le ZIP.
+  # Séparez les noms par des espaces.
+  # Ces fichiers doivent être à la racine du dépôt.
+  FILES_TO_ZIP: start.hta tv_recorder.htm channels.json
+
+  
+#    LIEN A COLLER DANS   README.MD  
+#  
+#  [Télécharger le zip](https://github.com/pounichka59/my-iptv-recorder/releases/download/latest/mon-iptv-recorder.zip)
+
+# ============================================================
+# Ne modifiez normalement rien en dessous
+# ============================================================
+
 on:
   push:
     branches:
@@ -17,12 +40,12 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Créer le fichier ZIP
-        run: zip -j mon-iptv-recorder.zip start.hta tv_recorder.htm channels.json
+        run: zip -j "${{ env.ZIP_NAME }}" ${{ env.FILES_TO_ZIP }}
 
       - name: Publier le ZIP
         uses: softprops/action-gh-release@v2
         with:
           tag_name: latest
           name: Dernière version
-          files: mon-iptv-recorder.zip
+          files: ${{ env.ZIP_NAME }}
           allow_updates: true
