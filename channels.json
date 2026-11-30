@@ -1,0 +1,23 @@
+{
+    "chaines": [
+        {"numero":"01","nom":"Pervyj","url":"pervyj","categorie":"Russie","favori":0},
+        {"numero":"02","nom":"Rossija","url":"rossija","categorie":"Russie","favori":1},
+        {"numero":"03","nom":"NTV","url":"ntv","categorie":"Russie","favori":0},
+        {"numero":"04","nom":"NTV Mir","url":"ntv-mir","categorie":"Russie","favori":0},
+        {"numero":"05","nom":"TNT","url":"TNT","categorie":"Russie","favori":0},
+        {"numero":"06","nom":"TNT4","url":"tnt4","categorie":"Russie","favori":0},
+        {"numero":"07","nom":"CTC","url":"CTC","categorie":"Russie","favori":0},
+        {"numero":"08","nom":"Bridge TV Shlager","url":"bridge-tv-shlager","categorie":"Music","favori":0},
+        {"numero":"09","nom":"RU TV","url":"ru-tv","categorie":"Music","favori":0},
+        {"numero":"10","nom":"Muz TV","url":"muz-tv","categorie":"Music","favori":0},
+        {"numero":"11","nom":"Inter UA","url":"inter-ua","categorie":"UA","favori":0},
+        {"numero":"12","nom":"1+1","url":"1-plus-1","categorie":"UA","favori":0},
+        {"numero":"13","nom":"2+2","url":"2-plus-2-ua","categorie":"UA","favori":0},
+        {"numero":"14","nom":"ICTV","url":"ictv-ua","categorie":"UA","favori":0},
+        {"numero":"15","nom":"Kus Kus","url":"kus-kus-ua","categorie":"UA","favori":0},
+        {"numero":"16","nom":"Novyj Kanal","url":"novyj-kanal-ua","categorie":"UA","favori":0},
+        {"numero":"17","nom":"STB","url":"stb-ua","categorie":"UA","favori":0},
+        {"numero":"18","nom":"NTN","url":"ntn-ua","categorie":"UA","favori":0},
+        {"numero":"19","nom":"24 Channel","url":"24ch-ua","categorie":"UA","favori":0}
+    ]
+}
