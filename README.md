@@ -11,7 +11,7 @@ Ce script vous permet d'enregistrer vos émissions TV favorites en qualité d'im
 - fonction de début d'entregistrement programmé, à désactiver ou réactiver à volonté selon vos besoins.
 
   
-objectif d'utilisation et avantages: 
+**objectif d'utilisation et avantages:**
 - obtenir l'enregistrement d'une emission TV
 - fin d'enregistrement automatique (rien à surveiller)
 - programmer un début d'enregistrement
@@ -19,14 +19,14 @@ objectif d'utilisation et avantages:
 - Fichier de sortie optimisé avec une qualité d'image parfaite
 - aucun réglage technique, tout est automatique...  (codec, nombre d'images par secondes, définition d'image, etc...).
 
-Mise en place (pour cet exemple: avec un pack Cbilling): 
+**Mise en place (pour cet exemple: avec un pack Cbilling):**
 - cliquer sur "Download" pour télécharger les trois fichiers complémentaires start.hta, tv_recorder.htm et channels.json, puis déposer les fichiers dans le repertoire de votre choix (exemple: dans  C:\PRG\IPTV_RECORDER\)
 - créer sur le bureau un raccourcis de start.hta.  Manipulation simple que je propose: CTRL+C pour copier le fichier puis clic droit sur le bureau et choisir "coller le raccourcis". Ensuite double cliquer sur le raccourcis pour lancer l'interface de cet outil.
 - nécessaire une premiere fois: saisir une première fois l'identifiant de votre pack et cliquer sur le bouton "modifier" afin de le conserver en mémoire.
 
 [![iptv-live-auto-recording-hta](README/watching_cbilling.png)](https://cbilling.eu/index.php)
 
-** projet d'évolution du script: **
+**projet d'évolution du script:**
 - modifier la destination du fichier de sortie (par exemple pour que le fichuer d'enregistrement soit déposé directement sur clef USB)
 - ajouter / supprimer un programme d'enregistrement
 - pilotage à distance: pour ajouter un programme d'enregistrement et l'activer
@@ -35,7 +35,7 @@ Mise en place (pour cet exemple: avec un pack Cbilling):
 - autres évolutions...
 
 
-** Objectif technique / découverte au travers de cet exercice: **
+**Objectif technique / découverte au travers de cet exercice:**
 
 Cet exemple permet de créer du contenu html (fichier texte avec extension .hta) exploitable sans navigateur, ... double cliquer sur ce fichier ouvre une fenetre html (position, dimension au choix en parametre) sans navigateur (interface épurée), pas de barre d'adresse ni moindre menu, juste afficher ce qu'il faut, avec ou sans bordules autour, comportant des fonctions capables d'agir sur les applications installées sur l'ordinateur, comme pour cet exemple avec VLC. vous créez donc sans aucun outil votre propre appli avec interface totalement libre et fonctions variées très puissantes, .... possibilité d'écrire dans des fichiers, de les lire, d'interpretter tout contenu, de lister le contenus de répertoires etc ...
 
